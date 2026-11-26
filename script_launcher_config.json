@@ -3127,7 +3127,7 @@
             "type": "folder",
             "width": 0,
             "require_password": false,
-            "text_color": "#ffff7f",
+            "text_color": "#ff55ff",
             "hover_color": "#1d1d2b",
             "hover_text_color": "#ff5500",
             "transparent_bg": true,
